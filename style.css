@@ -1,0 +1,21 @@
+
+.student_task{
+    padding-left: 5%;
+}
+
+.task_header h1{
+    font-size: 40px;
+    color: black;
+}
+
+.task_header p1{
+    font-size: 20px;
+    color: gray;
+}
+
+.task_header #add_task{
+    float: right;
+    margin-right: 30px;
+    padding: 10px;
+    display: inline;
+}
