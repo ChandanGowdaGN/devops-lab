@@ -1,20 +1,37 @@
 <!DOCTYPE html>
-<html>
-    <title>To Do List</title>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <script src="script.js" href="todo.js"></script>
-        <script src="https://kit.fontawesome.com/fff37026a8.js" crossorigin="anonymous"></script>
-    </head>
-    <body>
-        <div class="student_task">
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Student Task List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/fff37026a8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="student_task">
         <div class="task_header">
             <div>
                 <h1>Student Task List</h1>
-                <p1>Add, edit, or remove task from your list</p1>
+                <p>Add, edit, or remove tasks from your list</p>
             </div>
             <button id="add_task"><i class="fa-solid fa-plus"></i> Add New Task</button>
         </div>
+
+        <div id="task_form" class="card hidden">
+            <h3 id="form_title">Add Task</h3>
+            <form id="form">
+                <input type="text" id="task_input" placeholder="Task description" required>
+                <div class="row">
+                    <input type="date" id="date_input">
+                    <input type="time" id="time_input">
+                </div>
+                <div class="form_actions">
+                    <button type="submit" id="save_btn">Save</button>
+                    <button type="button" id="cancel_btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+
         <div class="task_display">
             <h3>Task List</h3>
             <table class="table_display">
@@ -26,11 +43,11 @@
                         <th>Action</th>
                     </tr>
                 </thead>
-                <tbody id="task_body">
-                    
-                </tbody>
+                <tbody id="task_body"></tbody>
             </table>
         </div>
-        </div>
-    </body>
+    </div>
+
+    <script src="todo.js" defer></script>
+</body>
 </html>
